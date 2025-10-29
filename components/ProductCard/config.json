@@ -1,0 +1,10 @@
+{
+  "dependencies": [],
+  "label": "Product Card",
+  "tags": [],
+  "context": [
+    {
+      "type": "product"
+    }
+  ]
+}

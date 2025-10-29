@@ -1,0 +1,709 @@
+[
+  {
+    "defaultValue": true,
+    "id": "productCard",
+    "label": "Product Card",
+    "type": "page",
+    "manifestOptions": [
+      {
+        "id": "image",
+        "label": "Image",
+        "type": "section",
+        "icon": "photo",
+        "defaultValue": true,
+        "manifestOptions": [
+          {
+            "type": "header",
+            "label": "Attributes"
+          },
+          {
+            "id": "imageSize",
+            "label": "Image Size",
+            "type": "select",
+            "defaultValue": "138",
+            "info": "Product cards in a grid will use the number of columns to determine the size.",
+            "options": [
+              {
+                "label": "Small",
+                "value": "138"
+              },
+              {
+                "label": "Large",
+                "value": "246"
+              }
+            ]
+          },
+          {
+            "id": "imageScale",
+            "label": "Image Scale",
+            "type": "select",
+            "defaultValue": "fill",
+            "options": [
+              {
+                "label": "Fit",
+                "value": "fit"
+              },
+              {
+                "label": "Fill",
+                "value": "fill"
+              }
+            ]
+          },
+          {
+            "id": "imageRatio",
+            "label": "Image Ratio",
+            "type": "select",
+            "defaultValue": "2/3",
+            "options": [
+              {
+                "label": "1:1",
+                "value": "1/1"
+              },
+              {
+                "label": "2:3",
+                "value": "2/3"
+              },
+              {
+                "label": "4:5",
+                "value": "4/5"
+              }
+            ]
+          },
+          {
+            "id": "cornerRadius",
+            "label": "Corners",
+            "type": "range",
+            "defaultValue": 4,
+            "min": 0,
+            "max": 500,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "type": "header",
+            "label": "Swipeable Images"
+          },
+          {
+            "id": "allowSwipeable",
+            "label": "Allow Swipeable",
+            "type": "toggle",
+            "defaultValue": true
+          },
+          {
+            "id": "swipeableColor",
+            "label": "Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "coreColors-brandColorPrimary"
+            }
+          }
+        ]
+      },
+      {
+        "id": "productTitle",
+        "label": "Product Title",
+        "type": "section",
+        "icon": "text-size",
+        "defaultValue": true,
+        "manifestOptions": [
+          {
+            "type": "header",
+            "label": "Typography"
+          },
+          {
+            "id": "font",
+            "label": "Font",
+            "type": "font-select",
+            "defaultValue": {
+              "family": "unset",
+              "weight": "unset"
+            }
+          },
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "range",
+            "defaultValue": 12,
+            "min": 1,
+            "max": 50,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "id": "color",
+            "label": "Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "textColors-productTitle"
+            }
+          },
+          {
+            "id": "uppercase",
+            "label": "Uppercase",
+            "type": "toggle",
+            "defaultValue": false
+          },
+          {
+            "id": "textAlignment",
+            "label": "Alignment",
+            "type": "text_alignment",
+            "defaultValue": "left"
+          },
+          {
+            "id": "wrapText",
+            "label": "Wrap Text",
+            "type": "toggle",
+            "defaultValue": true,
+            "info": "Enabling this will extend text to two lines instead of one. If the text extends, it ends in \"...\"."
+          }
+        ]
+      },
+      {
+        "id": "price",
+        "label": "Price",
+        "type": "section",
+        "icon": "text-size",
+        "defaultValue": true,
+        "manifestOptions": [
+          {
+            "type": "header",
+            "label": "Standard"
+          },
+          {
+            "id": "standardFont",
+            "label": "Font",
+            "type": "font-select",
+            "defaultValue": {
+              "family": "unset",
+              "weight": "600"
+            }
+          },
+          {
+            "id": "standardSize",
+            "label": "Size",
+            "type": "range",
+            "defaultValue": 14,
+            "min": 1,
+            "max": 50,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "id": "standardColor",
+            "label": "Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "textColors-priceText"
+            }
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "header",
+            "label": "Sale"
+          },
+          {
+            "id": "saleFont",
+            "label": "Font",
+            "type": "font-select",
+            "defaultValue": {
+              "family": "unset",
+              "weight": "600"
+            }
+          },
+          {
+            "id": "saleSize",
+            "label": "Size",
+            "type": "range",
+            "defaultValue": 14,
+            "min": 1,
+            "max": 50,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "id": "saleColor",
+            "label": "Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "textColors-salePriceText"
+            }
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "header",
+            "label": "Strike-through"
+          },
+          {
+            "id": "strikeThroughFont",
+            "label": "Font",
+            "type": "font-select",
+            "defaultValue": {
+              "family": "unset",
+              "weight": "600"
+            }
+          },
+          {
+            "id": "strikeThroughSize",
+            "label": "Size",
+            "type": "range",
+            "defaultValue": 14,
+            "min": 1,
+            "max": 50,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "id": "strikeThroughColor",
+            "label": "Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "textColors-strikethroughPriceText"
+            }
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "header",
+            "label": "Alignment"
+          },
+          {
+            "id": "textAlignment",
+            "label": "Alignment",
+            "type": "text_alignment",
+            "defaultValue": "left"
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "header",
+            "label": "Formatting"
+          },
+          {
+            "id": "hideZeroCents",
+            "label": "Hide Zero Cents",
+            "type": "toggle",
+            "defaultValue": false,
+            "info": "When enabled, prices ending in .00 will display without the cents (e.g., $10 instead of $10.00)"
+          }
+        ]
+      },
+      {
+        "id": "quickAdd",
+        "label": "Quick Add",
+        "type": "section",
+        "icon": "hand-click",
+        "defaultValue": true,
+        "manifestOptions": [
+          {
+            "type": "divider"
+          },
+          {
+            "id": "position",
+            "label": "Position with Product Details",
+            "type": "select",
+            "defaultValue": "above",
+            "options": [
+              {
+                "label": "Above",
+                "value": "above"
+              },
+              {
+                "label": "Below",
+                "value": "below"
+              }
+            ]
+          },
+          {
+            "type": "header",
+            "label": "Typography"
+          },
+          {
+            "id": "font",
+            "label": "Font",
+            "type": "font-select",
+            "defaultValue": {
+              "family": "unset",
+              "weight": "unset"
+            }
+          },
+          {
+            "id": "position",
+            "label": "Position with Product Details",
+            "type": "select",
+            "defaultValue": "above",
+            "options": [
+              {
+                "label": "Above",
+                "value": "above"
+              },
+              {
+                "label": "Below",
+                "value": "below"
+              }
+            ]
+          },
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "range",
+            "defaultValue": 12,
+            "min": 1,
+            "max": 50,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "id": "uppercase",
+            "label": "Uppercase",
+            "type": "toggle",
+            "defaultValue": false
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "header",
+            "label": "Default State"
+          },
+          {
+            "id": "defaultText",
+            "label": "Text",
+            "type": "text",
+            "defaultValue": "Add to Cart"
+          },
+          {
+            "id": "defaultIcon",
+            "label": "Icon Selection",
+            "type": "icon-select",
+            "defaultValue": {
+              "type": "web",
+              "url": "https://assets.tapcart.com/default-icon-options/plus.svg",
+              "assetID": null
+            }
+          },
+          {
+            "id": "defaultTextColor",
+            "label": "Icon + Text",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "buttonColors-primaryText"
+            }
+          },
+          {
+            "id": "defaultBackgroundColor",
+            "label": "Background",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "buttonColors-primaryFill"
+            }
+          },
+          {
+            "id": "defaultBorderColor",
+            "label": "Border",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "buttonColors-primaryOutlineColor"
+            }
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "header",
+            "label": "Sold Out State"
+          },
+          {
+            "id": "soldOutText",
+            "label": "Text",
+            "type": "text",
+            "defaultValue": "Sold Out"
+          },
+          {
+            "id": "soldOutIcon",
+            "label": "Icon Selection",
+            "type": "icon-select",
+            "defaultValue": {
+              "type": "web",
+              "url": "https://assets.tapcart.com/default-icon-options/circle_x.svg",
+              "assetID": null
+            }
+          },
+          {
+            "id": "soldOutTextColor",
+            "label": "Icon + Text",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "buttonColors-primaryText"
+            }
+          },
+          {
+            "id": "soldOutBackgroundColor",
+            "label": "Background",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "stateColors-disabled"
+            }
+          },
+          {
+            "id": "soldOutBorderColor",
+            "label": "Border",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "stateColors-disabled"
+            }
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "header",
+            "label": "Attributes"
+          },
+          {
+            "id": "cornerRadius",
+            "label": "Corners",
+            "type": "range",
+            "defaultValue": 4,
+            "min": 0,
+            "max": 500,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "header",
+            "label": "Padding & Alignment"
+          },
+          {
+            "id": "textAlignment",
+            "label": "Alignment",
+            "type": "text_alignment",
+            "defaultValue": "center"
+          },
+          {
+            "id": "padding",
+            "type": "padding",
+            "label": "",
+            "defaultValue": {
+              "top": 8,
+              "bottom": 8,
+              "left": 8,
+              "right": 8
+            }
+          }
+        ]
+      },
+      {
+        "id": "favorites",
+        "label": "Favorites",
+        "type": "section",
+        "icon": "hand-click",
+        "defaultValue": true,
+        "manifestOptions": [
+          {
+            "type": "header",
+            "label": "Requires a favorite/wishlist integration."
+          },
+          {
+            "type": "header",
+            "label": "Design Options"
+          },
+          {
+            "id": "position",
+            "label": "Position on Image",
+            "type": "select",
+            "defaultValue": "below-image-on-right",
+            "options": [
+              {
+                "label": "Top Left",
+                "value": "top-left"
+              },
+              {
+                "label": "Top Right",
+                "value": "top-right"
+              },
+              {
+                "label": "Bottom Left",
+                "value": "bottom-left"
+              },
+              {
+                "label": "Bottom Right",
+                "value": "bottom-right"
+              },
+              {
+                "label": "Below Image",
+                "value": "below-image-on-right"
+              }
+            ]
+          },
+          {
+            "type": "header",
+            "label": "Icon"
+          },
+          {
+            "id": "unfavoritedIcon",
+            "label": "Unfavorited Icon",
+            "type": "icon-select",
+            "defaultValue": {
+              "type": "web",
+              "url": "https://assets.tapcart.com/default-icon-options/heart.svg",
+              "assetID": null
+            }
+          },
+          {
+            "id": "unfavoritedColor",
+            "label": "Unfavorited Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "coreColors-secondaryIcon"
+            }
+          },
+          {
+            "id": "favoritedIcon",
+            "label": "Favorited Icon",
+            "type": "icon-select",
+            "defaultValue": {
+              "type": "web",
+              "url": "https://assets.tapcart.com/default-icon-options/heart-1.svg",
+              "assetID": null
+            }
+          },
+          {
+            "id": "favoritedColor",
+            "label": "Favorited Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "stateColors-favorites"
+            }
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "header",
+            "label": "Background"
+          },
+          {
+            "id": "backgroundColor",
+            "label": "Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "coreColors-inputBackground"
+            }
+          },
+          {
+            "id": "cornerRadius",
+            "label": "Corners",
+            "type": "range",
+            "defaultValue": 4,
+            "min": 0,
+            "max": 500,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "id": "showBackground",
+            "type": "toggle",
+            "label": "Show Background",
+            "defaultValue": false
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "header",
+            "label": "Border"
+          },
+          {
+            "id": "borderColor",
+            "label": "Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "coreColors-pageColor"
+            }
+          },
+          {
+            "id": "borderSides",
+            "label": "Sides",
+            "type": "border-sides",
+            "defaultValue": [
+              "all"
+            ]
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "header",
+            "label": "Padding"
+          },
+          {
+            "id": "padding",
+            "type": "padding",
+            "label": "",
+            "defaultValue": {
+              "top": 8,
+              "bottom": 8,
+              "left": 8,
+              "right": 8
+            }
+          }
+        ]
+      },
+      {
+        "id": "spacing",
+        "label": "Spacing",
+        "type": "section",
+        "icon": "box-padding",
+        "defaultValue": true,
+        "manifestOptions": [
+          {
+            "id": "verticalGap",
+            "label": "Vertical Space Between",
+            "type": "range",
+            "defaultValue": 16,
+            "min": 0,
+            "max": 1000,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "id": "horizontalGap",
+            "label": "Horizontal Space Between",
+            "type": "range",
+            "defaultValue": 7,
+            "min": 0,
+            "max": 1000,
+            "unit": "px",
+            "step": 1
+          }
+        ]
+      }
+    ],
+    "manifestHydrationKey": "component:ProductCard",
+    "_hydratedFrom": "preset:ProductCard"
+  }
+]

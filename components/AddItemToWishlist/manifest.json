@@ -1,0 +1,998 @@
+[
+  {
+    "defaultValue": true,
+    "id": "addItemToWishlist",
+    "label": "Add Item To Wishlist",
+    "type": "page",
+    "manifestOptions": [
+      {
+        "id": "unauthenticated",
+        "label": "Unauthenticated State",
+        "type": "section",
+        "icon": "user-x",
+        "defaultValue": true,
+        "manifestOptions": [
+          {
+            "type": "header",
+            "label": "Content"
+          },
+          {
+            "id": "favoriteMessage",
+            "label": "Message",
+            "type": "text",
+            "defaultValue": "Create an account to save your favorites"
+          },
+          {
+            "id": "favoriteMessageFont",
+            "label": "Message Font",
+            "type": "font-select",
+            "defaultValue": {
+              "family": "unset",
+              "weight": "400"
+            }
+          },
+          {
+            "id": "favoriteMessageTextColor",
+            "label": "Message Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "textColors-primaryColor"
+            }
+          },
+          {
+            "id": "favoriteMessageSize",
+            "label": "Message Size",
+            "type": "range",
+            "defaultValue": 18,
+            "min": 10,
+            "max": 50,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "id": "favoriteMessageTextAlignment",
+            "label": "Message Text Alignment",
+            "type": "select",
+            "defaultValue": "center",
+            "options": [
+              {
+                "label": "Left",
+                "value": "left"
+              },
+              {
+                "label": "Center",
+                "value": "center"
+              },
+              {
+                "label": "Right",
+                "value": "right"
+              }
+            ]
+          },
+          {
+            "id": "favoriteMessageUppercase",
+            "label": "Uppercase",
+            "type": "toggle",
+            "defaultValue": false
+          },
+          {
+            "id": "favoritesBackground",
+            "label": "Background Image",
+            "type": "asset-upload",
+            "description": "Upload a background image for the login content",
+            "supportedFileTypes": [
+              "image"
+            ],
+            "defaultValue": {
+              "url": "",
+              "naturalAspectRatio": "16:9"
+            }
+          },
+          {
+            "type": "header",
+            "label": "Login Button"
+          },
+          {
+            "id": "buttonText",
+            "label": "Button Text",
+            "type": "text",
+            "defaultValue": "Login"
+          },
+          {
+            "id": "buttonFont",
+            "label": "Font",
+            "type": "font-select",
+            "defaultValue": {
+              "family": "unset",
+              "weight": "600"
+            }
+          },
+          {
+            "id": "buttonSize",
+            "label": "Size",
+            "type": "range",
+            "defaultValue": 16,
+            "min": 12,
+            "max": 24,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "id": "buttonColor",
+            "label": "Text Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "buttonColors-primaryText"
+            }
+          },
+          {
+            "id": "buttonBackgroundColor",
+            "label": "Background Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "buttonColors-primaryFill"
+            }
+          },
+          {
+            "id": "buttonBorderColor",
+            "label": "Border Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "buttonColors-primaryOutlineColor"
+            }
+          },
+          {
+            "id": "buttonCornerRadius",
+            "label": "Corner Radius",
+            "type": "range",
+            "defaultValue": 8,
+            "min": 0,
+            "max": 20,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "id": "buttonLayout",
+            "label": "Button Layout",
+            "type": "select",
+            "defaultValue": "full",
+            "options": [
+              {
+                "label": "Full Width",
+                "value": "full"
+              },
+              {
+                "label": "Left",
+                "value": "left"
+              },
+              {
+                "label": "Right",
+                "value": "right"
+              },
+              {
+                "label": "Center",
+                "value": "center"
+              }
+            ]
+          },
+          {
+            "id": "buttonPadding",
+            "type": "padding",
+            "label": "Button Padding",
+            "defaultValue": {
+              "top": 12,
+              "bottom": 12,
+              "left": 16,
+              "right": 16
+            }
+          },
+          {
+            "id": "buttonIconDetails",
+            "label": "Button Icon",
+            "type": "icon-select",
+            "defaultValue": {
+              "type": "web",
+              "url": "",
+              "assetID": null
+            }
+          },
+          {
+            "id": "buttonIconColor",
+            "label": "Icon Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "buttonColors-primaryText"
+            }
+          },
+          {
+            "id": "buttonShadow",
+            "label": "Shadow",
+            "type": "toggle",
+            "defaultValue": false
+          },
+          {
+            "type": "header",
+            "label": "Layout"
+          },
+          {
+            "id": "contentGap",
+            "label": "Content Gap",
+            "type": "range",
+            "defaultValue": 16,
+            "min": 0,
+            "max": 48,
+            "unit": "px",
+            "step": 4
+          },
+          {
+            "id": "containerPadding",
+            "type": "padding",
+            "label": "Container Padding",
+            "defaultValue": {
+              "top": 16,
+              "bottom": 16,
+              "left": 16,
+              "right": 16
+            }
+          }
+        ]
+      },
+      {
+        "id": "button",
+        "label": "Button Settings",
+        "type": "section",
+        "icon": "heart",
+        "defaultValue": true,
+        "manifestOptions": [
+          {
+            "type": "header",
+            "label": "Content"
+          },
+          {
+            "id": "text",
+            "label": "Text",
+            "type": "text",
+            "defaultValue": "Add to Wishlist"
+          },
+          {
+            "id": "iconDetails",
+            "label": "Icon Selection",
+            "type": "icon-select",
+            "defaultValue": {
+              "type": "web",
+              "url": "",
+              "assetID": null
+            }
+          },
+          {
+            "id": "iconColor",
+            "label": "Icon Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "buttonColors-primaryText"
+            }
+          },
+          {
+            "type": "header",
+            "label": "Typography"
+          },
+          {
+            "id": "font",
+            "label": "Font",
+            "type": "font-select",
+            "defaultValue": {
+              "family": "unset",
+              "weight": "600"
+            }
+          },
+          {
+            "id": "size",
+            "label": "Size",
+            "type": "range",
+            "defaultValue": 14,
+            "min": 10,
+            "max": 24,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "id": "color",
+            "label": "Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "buttonColors-primaryText"
+            }
+          },
+          {
+            "id": "uppercase",
+            "label": "Uppercase",
+            "type": "toggle",
+            "defaultValue": false
+          },
+          {
+            "id": "textAlignment",
+            "label": "Alignment",
+            "type": "text_alignment",
+            "defaultValue": "center"
+          },
+          {
+            "type": "header",
+            "label": "Background & Layout"
+          },
+          {
+            "id": "buttonLayout",
+            "label": "Layout",
+            "type": "select",
+            "defaultValue": "full",
+            "options": [
+              {
+                "label": "Full Width",
+                "value": "full"
+              },
+              {
+                "label": "Left",
+                "value": "left"
+              },
+              {
+                "label": "Right",
+                "value": "right"
+              },
+              {
+                "label": "Center",
+                "value": "center"
+              }
+            ]
+          },
+          {
+            "id": "backgroundColor",
+            "label": "Background Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "buttonColors-primaryFill"
+            }
+          },
+          {
+            "id": "borderColor",
+            "label": "Border Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "buttonColors-primaryOutlineColor"
+            }
+          },
+          {
+            "id": "cornerRadius",
+            "label": "Corner Radius",
+            "type": "range",
+            "defaultValue": 8,
+            "min": 0,
+            "max": 20,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "id": "padding",
+            "type": "padding",
+            "label": "Padding",
+            "defaultValue": {
+              "top": 12,
+              "bottom": 12,
+              "left": 16,
+              "right": 16
+            }
+          },
+          {
+            "id": "backgroundShadow",
+            "label": "Shadow",
+            "type": "toggle",
+            "defaultValue": false
+          }
+        ]
+      },
+      {
+        "id": "wishlistSelect",
+        "label": "Wishlist Select",
+        "type": "section",
+        "icon": "list",
+        "defaultValue": true,
+        "manifestOptions": [
+          {
+            "type": "header",
+            "label": "Trigger"
+          },
+          {
+            "id": "headerText",
+            "label": "Header Text",
+            "type": "text",
+            "defaultValue": "My Wishlists"
+          },
+          {
+            "id": "headerFont",
+            "label": "Header Font",
+            "type": "font-select",
+            "defaultValue": {
+              "family": "unset",
+              "weight": "600"
+            }
+          },
+          {
+            "id": "headerSize",
+            "label": "Header Size",
+            "type": "range",
+            "defaultValue": 13,
+            "min": 12,
+            "max": 28,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "id": "headerColor",
+            "label": "Header Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "textColors-secondaryColor"
+            }
+          },
+          {
+            "id": "headerUppercase",
+            "label": "Header Uppercase",
+            "type": "toggle",
+            "defaultValue": true
+          },
+          {
+            "id": "placeholderText",
+            "label": "Placeholder Text",
+            "type": "text",
+            "defaultValue": "Select a wishlist"
+          },
+          {
+            "id": "triggerBackgroundColor",
+            "label": "Background Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "coreColors-pageColor"
+            }
+          },
+          {
+            "id": "triggerBorderColor",
+            "label": "Border Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "coreColors-brandColorPrimary"
+            }
+          },
+          {
+            "id": "triggerCornerRadius",
+            "label": "Corner Radius",
+            "type": "range",
+            "defaultValue": 10,
+            "min": 0,
+            "max": 20,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "id": "triggerPadding",
+            "type": "padding",
+            "label": "Padding",
+            "defaultValue": {
+              "top": 8,
+              "bottom": 8,
+              "left": 8,
+              "right": 8
+            }
+          },
+          {
+            "type": "header",
+            "label": "Dropdown Icon"
+          },
+          {
+            "id": "dropdownIcon",
+            "label": "Icon Selection",
+            "type": "icon-select",
+            "defaultValue": {
+              "type": "web",
+              "url": "",
+              "assetID": null
+            }
+          },
+          {
+            "id": "dropdownIconColor",
+            "label": "Icon Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "coreColors-secondaryIcon"
+            }
+          },
+          {
+            "id": "dropdownIconSize",
+            "label": "Icon Size",
+            "type": "select",
+            "defaultValue": "xs",
+            "options": [
+              {
+                "label": "Extra Small (16px)",
+                "value": "xs"
+              },
+              {
+                "label": "Small (20px)",
+                "value": "sm"
+              },
+              {
+                "label": "Medium (24px)",
+                "value": "md"
+              },
+              {
+                "label": "Large (56px)",
+                "value": "lg"
+              }
+            ]
+          },
+          {
+            "type": "header",
+            "label": "Dropdown Content"
+          },
+          {
+            "id": "contentBackgroundColor",
+            "label": "Background Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "coreColors-inputBackground"
+            }
+          },
+          {
+            "id": "contentBorderColor",
+            "label": "Border Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "coreColors-brandColorPrimary"
+            }
+          },
+          {
+            "id": "contentCornerRadius",
+            "label": "Corner Radius",
+            "type": "range",
+            "defaultValue": 6,
+            "min": 0,
+            "max": 20,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "id": "contentMaxHeight",
+            "label": "Max Height",
+            "type": "range",
+            "defaultValue": 200,
+            "min": 100,
+            "max": 400,
+            "unit": "px",
+            "step": 10
+          },
+          {
+            "type": "header",
+            "label": "Wishlist Items"
+          },
+          {
+            "id": "defaultImageIcon",
+            "label": "Default Image Icon",
+            "type": "icon-select",
+            "defaultValue": {
+              "type": "web",
+              "url": "",
+              "assetID": null
+            }
+          },
+          {
+            "id": "defaultImageBackground",
+            "label": "Default Image Background",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "stateColors-skeleton"
+            }
+          },
+          {
+            "id": "defaultImageIconColor",
+            "label": "Default Image Icon Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "coreColors-secondaryIcon"
+            }
+          },
+          {
+            "id": "imageLeftBorderRadius",
+            "label": "Image Left Border Radius",
+            "type": "range",
+            "defaultValue": 4,
+            "min": 0,
+            "max": 20,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "id": "imageRightBorderRadius",
+            "label": "Image Right Border Radius",
+            "type": "range",
+            "defaultValue": 4,
+            "min": 0,
+            "max": 20,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "id": "itemSelectedColor",
+            "label": "Selected Background",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "stateColors-skeleton"
+            }
+          },
+          {
+            "id": "itemDividerColor",
+            "label": "Divider Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "coreColors-dividingLines"
+            }
+          },
+          {
+            "type": "header",
+            "label": "Typography"
+          },
+          {
+            "id": "nameTextColor",
+            "label": "Name Text Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "textColors-primaryColor"
+            }
+          },
+          {
+            "id": "nameFont",
+            "label": "Name Font",
+            "type": "font-select",
+            "defaultValue": {
+              "family": "unset",
+              "weight": "400"
+            }
+          },
+          {
+            "id": "nameSize",
+            "label": "Name Size",
+            "type": "range",
+            "defaultValue": 14,
+            "min": 10,
+            "max": 18,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "id": "countTextColor",
+            "label": "Count Text Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "textColors-secondaryColor"
+            }
+          },
+          {
+            "id": "countFont",
+            "label": "Count Font",
+            "type": "font-select",
+            "defaultValue": {
+              "family": "unset",
+              "weight": "400"
+            }
+          },
+          {
+            "id": "countSize",
+            "label": "Count Size",
+            "type": "range",
+            "defaultValue": 12,
+            "min": 10,
+            "max": 16,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "type": "header",
+            "label": "Create New Button"
+          },
+          {
+            "id": "createNewTextColor",
+            "label": "Text Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "coreColors-brandColorPrimary"
+            }
+          },
+          {
+            "id": "createNewBackgroundColor",
+            "label": "Background Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "coreColors-inputBackground"
+            }
+          },
+          {
+            "id": "createNewBorderColor",
+            "label": "Border Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "coreColors-dividingLines"
+            }
+          }
+        ]
+      },
+      {
+        "id": "variantSelectors",
+        "label": "Variant Selectors",
+        "type": "section",
+        "icon": "square-check",
+        "defaultValue": true,
+        "manifestOptions": [
+          {
+            "type": "header",
+            "label": "Content"
+          },
+          {
+            "id": "hideSingleVariants",
+            "label": "Hide Single Option Variants",
+            "type": "toggle",
+            "defaultValue": false
+          },
+          {
+            "type": "header",
+            "label": "Option Label"
+          },
+          {
+            "id": "labelFont",
+            "label": "Font",
+            "type": "font-select",
+            "defaultValue": {
+              "family": "unset",
+              "weight": "unset"
+            }
+          },
+          {
+            "id": "labelSize",
+            "label": "Size",
+            "type": "range",
+            "defaultValue": 16,
+            "min": 10,
+            "max": 24,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "id": "labelColor",
+            "label": "Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "textColors-primaryColor"
+            }
+          },
+          {
+            "id": "labelTextAlignment",
+            "label": "Alignment",
+            "type": "text_alignment",
+            "defaultValue": "left"
+          },
+          {
+            "id": "labelUppercase",
+            "label": "Uppercase",
+            "type": "toggle",
+            "defaultValue": false
+          },
+          {
+            "type": "header",
+            "label": "Selector Text"
+          },
+          {
+            "id": "textFont",
+            "label": "Font",
+            "type": "font-select",
+            "defaultValue": {
+              "family": "unset",
+              "weight": "unset"
+            }
+          },
+          {
+            "id": "textSize",
+            "label": "Size",
+            "type": "range",
+            "defaultValue": 14,
+            "min": 10,
+            "max": 24,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "id": "selectedTextColor",
+            "label": "Selected Text Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "textColors-primaryColor"
+            }
+          },
+          {
+            "id": "unselectedTextColor",
+            "label": "Unselected Text Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "textColors-secondaryColor"
+            }
+          },
+          {
+            "id": "soldOutTextColor",
+            "label": "Sold Out Text Color",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "stateColors-disabled"
+            }
+          },
+          {
+            "id": "textUppercase",
+            "label": "Uppercase",
+            "type": "toggle",
+            "defaultValue": false
+          },
+          {
+            "type": "header",
+            "label": "Selector Background"
+          },
+          {
+            "id": "selectedBackgroundColor",
+            "label": "Selected Background",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": ""
+            }
+          },
+          {
+            "id": "unselectedBackgroundColor",
+            "label": "Unselected Background",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": ""
+            }
+          },
+          {
+            "id": "soldOutBackgroundColor",
+            "label": "Sold Out Background",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": ""
+            }
+          },
+          {
+            "id": "cornerRadius",
+            "label": "Corner Radius",
+            "type": "range",
+            "defaultValue": 4,
+            "min": 0,
+            "max": 50,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "type": "header",
+            "label": "Selector Border"
+          },
+          {
+            "id": "selectedBorderColor",
+            "label": "Selected Border",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "coreColors-brandColorPrimary"
+            }
+          },
+          {
+            "id": "unselectedBorderColor",
+            "label": "Unselected Border",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "coreColors-dividingLines"
+            }
+          },
+          {
+            "id": "soldOutBorderColor",
+            "label": "Sold Out Border",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": "coreColors-dividingLines"
+            }
+          },
+          {
+            "id": "borderWidth",
+            "label": "Border Width",
+            "type": "range",
+            "defaultValue": 1,
+            "min": 0,
+            "max": 6,
+            "unit": "px",
+            "step": 1
+          },
+          {
+            "id": "selectorPadding",
+            "type": "padding",
+            "label": "Selector Padding",
+            "defaultValue": {
+              "top": 8,
+              "bottom": 8,
+              "left": 16,
+              "right": 16
+            }
+          },
+          {
+            "type": "header",
+            "label": "Layout"
+          },
+          {
+            "id": "containerPadding",
+            "type": "padding",
+            "label": "Container Padding",
+            "defaultValue": {
+              "top": 16,
+              "bottom": 16,
+              "left": 12,
+              "right": 16
+            }
+          },
+          {
+            "id": "containerBackgroundColor",
+            "label": "Container Background",
+            "type": "color-select",
+            "defaultValue": {
+              "type": "brand-kit",
+              "value": ""
+            }
+          },
+          {
+            "id": "optionGap",
+            "label": "Gap Between Options",
+            "type": "range",
+            "defaultValue": 10,
+            "min": 0,
+            "max": 32,
+            "unit": "px",
+            "step": 2
+          }
+        ]
+      }
+    ],
+    "manifestHydrationKey": "component:AddItemToWishlist",
+    "_hydratedFrom": "preset:AddItemToWishlist"
+  }
+]

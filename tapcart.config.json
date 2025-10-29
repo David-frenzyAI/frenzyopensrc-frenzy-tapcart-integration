@@ -1,0 +1,56 @@
+{
+  "appId": "oXata16X9h",
+  "dependencies": {},
+  "blocks": {
+    "Eric Support  Feel free to delete": {
+      "version": 8,
+      "id": "6822eaadf1192a57c0bde382"
+    },
+    "Custom Block - wt4oGVDC - fgIOJIYc": {
+      "version": 3,
+      "id": "682338eb6d7b3f1e990313da"
+    },
+    "testblock": {
+      "version": 48,
+      "id": "6827077b3d233471e7649c0e"
+    },
+    "Variable output": {
+      "version": 5,
+      "id": "683a0cbc2b7e527e7e13bad5"
+    },
+    "Simple Render block": {
+      "version": 3,
+      "id": "685c4a3d98777facea8628b8"
+    },
+    "Frenzy Product Carousel from Template": {
+      "version": 1,
+      "id": "685c4e7098777facea867d88"
+    },
+    "Product Carousel API": {
+      "version": 8,
+      "id": "685c57a61f9e4898e0c841fa"
+    },
+    "Custom Block - KHn0oprb": {
+      "version": 1,
+      "id": "68870bd568d2450d31c85b7a"
+    },
+    "Custom Block - vRvVydqR": {
+      "version": 1,
+      "id": "68d372a58c19ec4313b15f94"
+    },
+    "Custom Block - rkGxPLGd": {
+      "version": 1,
+      "id": "6900c9bb26e491a04fbf0f34"
+    }
+  },
+  "components": {
+    "Product Card": {
+      "id": "68e46b5ba424964501228d63",
+      "version": 11
+    },
+    "Add Item To Wishlist": {
+      "id": "68eea84f6bf568fe6af87e45",
+      "version": 3
+    }
+  }
+}

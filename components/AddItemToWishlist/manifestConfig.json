@@ -1,0 +1,287 @@
+{
+  "addItemToWishlist": {
+    "unauthenticated": {
+      "enabled": true,
+      "favoriteMessage": "Create an account to save your favorites",
+      "favoriteMessageFont": {
+        "family": "unset",
+        "weight": "400"
+      },
+      "favoriteMessageTextColor": {
+        "type": "brand-kit",
+        "value": "textColors-primaryColor"
+      },
+      "favoriteMessageSize": 18,
+      "favoriteMessageTextAlignment": "center",
+      "favoriteMessageUppercase": false,
+      "favoritesBackground": {
+        "url": "",
+        "naturalAspectRatio": "16:9"
+      },
+      "buttonText": "Login",
+      "buttonFont": {
+        "family": "unset",
+        "weight": "600"
+      },
+      "buttonSize": 16,
+      "buttonColor": {
+        "type": "brand-kit",
+        "value": "buttonColors-primaryText"
+      },
+      "buttonBackgroundColor": {
+        "type": "brand-kit",
+        "value": "buttonColors-primaryFill"
+      },
+      "buttonBorderColor": {
+        "type": "brand-kit",
+        "value": "buttonColors-primaryOutlineColor"
+      },
+      "buttonCornerRadius": 8,
+      "buttonLayout": "full",
+      "buttonPadding": {
+        "top": 12,
+        "bottom": 12,
+        "left": 16,
+        "right": 16
+      },
+      "buttonIconDetails": {
+        "type": "web",
+        "url": "",
+        "assetID": null
+      },
+      "buttonIconColor": {
+        "type": "brand-kit",
+        "value": "buttonColors-primaryText"
+      },
+      "buttonShadow": false,
+      "contentGap": 16,
+      "containerPadding": {
+        "top": 16,
+        "bottom": 16,
+        "left": 16,
+        "right": 16
+      }
+    },
+    "button": {
+      "enabled": true,
+      "text": "Add to Wishlist",
+      "iconDetails": {
+        "type": "web",
+        "url": "",
+        "assetID": null
+      },
+      "iconColor": {
+        "type": "brand-kit",
+        "value": "buttonColors-primaryText"
+      },
+      "font": {
+        "family": "unset",
+        "weight": "600"
+      },
+      "size": 14,
+      "color": {
+        "type": "brand-kit",
+        "value": "buttonColors-primaryText"
+      },
+      "uppercase": false,
+      "textAlignment": "center",
+      "buttonLayout": "full",
+      "backgroundColor": {
+        "type": "brand-kit",
+        "value": "buttonColors-primaryFill"
+      },
+      "borderColor": {
+        "type": "brand-kit",
+        "value": "buttonColors-primaryOutlineColor"
+      },
+      "cornerRadius": 8,
+      "padding": {
+        "top": 12,
+        "bottom": 12,
+        "left": 16,
+        "right": 16
+      },
+      "backgroundShadow": false
+    },
+    "wishlistSelect": {
+      "enabled": true,
+      "headerText": "My Wishlists",
+      "headerFont": {
+        "family": "unset",
+        "weight": "600"
+      },
+      "headerSize": 13,
+      "headerColor": {
+        "type": "brand-kit",
+        "value": "textColors-secondaryColor"
+      },
+      "headerUppercase": true,
+      "placeholderText": "Select a wishlist",
+      "triggerBackgroundColor": {
+        "type": "brand-kit",
+        "value": "coreColors-pageColor"
+      },
+      "triggerBorderColor": {
+        "type": "brand-kit",
+        "value": "coreColors-brandColorPrimary"
+      },
+      "triggerCornerRadius": 10,
+      "triggerPadding": {
+        "top": 8,
+        "bottom": 8,
+        "left": 8,
+        "right": 8
+      },
+      "dropdownIcon": {
+        "type": "web",
+        "url": "",
+        "assetID": null
+      },
+      "dropdownIconColor": {
+        "type": "brand-kit",
+        "value": "coreColors-secondaryIcon"
+      },
+      "dropdownIconSize": "xs",
+      "contentBackgroundColor": {
+        "type": "brand-kit",
+        "value": "coreColors-inputBackground"
+      },
+      "contentBorderColor": {
+        "type": "brand-kit",
+        "value": "coreColors-brandColorPrimary"
+      },
+      "contentCornerRadius": 6,
+      "contentMaxHeight": 200,
+      "defaultImageIcon": {
+        "type": "web",
+        "url": "",
+        "assetID": null
+      },
+      "defaultImageBackground": {
+        "type": "brand-kit",
+        "value": "stateColors-skeleton"
+      },
+      "defaultImageIconColor": {
+        "type": "brand-kit",
+        "value": "coreColors-secondaryIcon"
+      },
+      "imageLeftBorderRadius": 4,
+      "imageRightBorderRadius": 4,
+      "itemSelectedColor": {
+        "type": "brand-kit",
+        "value": "stateColors-skeleton"
+      },
+      "itemDividerColor": {
+        "type": "brand-kit",
+        "value": "coreColors-dividingLines"
+      },
+      "nameTextColor": {
+        "type": "brand-kit",
+        "value": "textColors-primaryColor"
+      },
+      "nameFont": {
+        "family": "unset",
+        "weight": "400"
+      },
+      "nameSize": 14,
+      "countTextColor": {
+        "type": "brand-kit",
+        "value": "textColors-secondaryColor"
+      },
+      "countFont": {
+        "family": "unset",
+        "weight": "400"
+      },
+      "countSize": 12,
+      "createNewTextColor": {
+        "type": "brand-kit",
+        "value": "coreColors-brandColorPrimary"
+      },
+      "createNewBackgroundColor": {
+        "type": "brand-kit",
+        "value": "coreColors-inputBackground"
+      },
+      "createNewBorderColor": {
+        "type": "brand-kit",
+        "value": "coreColors-dividingLines"
+      }
+    },
+    "variantSelectors": {
+      "enabled": true,
+      "hideSingleVariants": false,
+      "labelFont": {
+        "family": "unset",
+        "weight": "unset"
+      },
+      "labelSize": 16,
+      "labelColor": {
+        "type": "brand-kit",
+        "value": "textColors-primaryColor"
+      },
+      "labelTextAlignment": "left",
+      "labelUppercase": false,
+      "textFont": {
+        "family": "unset",
+        "weight": "unset"
+      },
+      "textSize": 14,
+      "selectedTextColor": {
+        "type": "brand-kit",
+        "value": "textColors-primaryColor"
+      },
+      "unselectedTextColor": {
+        "type": "brand-kit",
+        "value": "textColors-secondaryColor"
+      },
+      "soldOutTextColor": {
+        "type": "brand-kit",
+        "value": "stateColors-disabled"
+      },
+      "textUppercase": false,
+      "selectedBackgroundColor": {
+        "type": "brand-kit",
+        "value": ""
+      },
+      "unselectedBackgroundColor": {
+        "type": "brand-kit",
+        "value": ""
+      },
+      "soldOutBackgroundColor": {
+        "type": "brand-kit",
+        "value": ""
+      },
+      "cornerRadius": 4,
+      "selectedBorderColor": {
+        "type": "brand-kit",
+        "value": "coreColors-brandColorPrimary"
+      },
+      "unselectedBorderColor": {
+        "type": "brand-kit",
+        "value": "coreColors-dividingLines"
+      },
+      "soldOutBorderColor": {
+        "type": "brand-kit",
+        "value": "coreColors-dividingLines"
+      },
+      "borderWidth": 1,
+      "selectorPadding": {
+        "top": 8,
+        "bottom": 8,
+        "left": 16,
+        "right": 16
+      },
+      "containerPadding": {
+        "top": 16,
+        "bottom": 16,
+        "left": 12,
+        "right": 16
+      },
+      "containerBackgroundColor": {
+        "type": "brand-kit",
+        "value": ""
+      },
+      "optionGap": 10
+    },
+    "enabled": true
+  }
+}

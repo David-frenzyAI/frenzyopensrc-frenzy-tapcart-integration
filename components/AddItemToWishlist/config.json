@@ -1,0 +1,16 @@
+{
+  "dependencies": [],
+  "label": "Add Item To Wishlist",
+  "tags": [],
+  "context": [
+    {
+      "type": "product",
+      "inputMapping": {
+        "id": "productId"
+      }
+    },
+    {
+      "type": "authentication"
+    }
+  ]
+}

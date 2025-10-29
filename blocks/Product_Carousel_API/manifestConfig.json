@@ -1,0 +1,183 @@
+{
+  "dataSourceId": "216535",
+  "header": {
+    "title": {
+      "text": "Styles you might also like.",
+      "font": {
+        "family": "Karla",
+        "weight": "500"
+      },
+      "size": 15,
+      "color": {
+        "type": "brand-kit",
+        "value": "textColors-primaryColor"
+      },
+      "uppercase": false,
+      "enabled": true
+    },
+    "enabled": true
+  },
+  "productCard": {
+    "favorites": {
+      "enabled": false,
+      "position": "below-image-on-right",
+      "unfavoritedIcon": {
+        "url": "https://assets.tapcart.com/default-icon-options/heart.svg"
+      },
+      "unfavoritedColor": {
+        "type": "brand-kit",
+        "value": "coreColors-secondaryIcon"
+      },
+      "favoritedIcon": {
+        "url": "https://assets.tapcart.com/default-icon-options/heart-1.svg"
+      },
+      "favoritedColor": {
+        "type": "brand-kit",
+        "value": "stateColors-favorites"
+      },
+      "backgroundColor": {
+        "type": "brand-kit",
+        "value": "coreColors-inputBackground"
+      },
+      "cornerRadius": 4,
+      "showBackground": false,
+      "borderColor": {
+        "type": "brand-kit",
+        "value": "coreColors-inputBackground"
+      },
+      "borderSides": [
+        "all"
+      ],
+      "padding": {
+        "top": 8,
+        "bottom": 8,
+        "left": 8,
+        "right": 8
+      }
+    },
+    "productTitle": {
+      "font": {
+        "family": "Karla Medium",
+        "weight": 500
+      },
+      "color": {
+        "type": "brand-kit",
+        "value": "coreColors-brandColorPrimary"
+      },
+      "wrapText": false,
+      "uppercase": true,
+      "size": 14,
+      "textAlignment": "left",
+      "enabled": true
+    },
+    "image": {
+      "imageRatio": "4/5",
+      "imageScale": "fill",
+      "cornerRadius": 4,
+      "enabled": true
+    },
+    "price": {
+      "standardSize": 12,
+      "saleSize": 12,
+      "strikeThroughSize": 12,
+      "standardFont": {
+        "family": "unset",
+        "weight": "600"
+      },
+      "standardColor": {
+        "type": "brand-kit",
+        "value": "textColors-priceText"
+      },
+      "saleFont": {
+        "family": "unset",
+        "weight": "600"
+      },
+      "saleColor": {
+        "type": "brand-kit",
+        "value": "textColors-salePriceText"
+      },
+      "strikeThroughFont": {
+        "family": "unset",
+        "weight": "600"
+      },
+      "strikeThroughColor": {
+        "type": "brand-kit",
+        "value": "textColors-strikethroughPriceText"
+      },
+      "textAlignment": "left",
+      "enabled": true
+    },
+    "quickAdd": {
+      "enabled": true,
+      "font": {
+        "family": "unset",
+        "weight": "unset"
+      },
+      "size": 12,
+      "uppercase": false,
+      "defaultText": "Add to Cart",
+      "defaultIcon": {
+        "url": "https://assets.tapcart.com/default-icon-options/plus.svg"
+      },
+      "defaultTextColor": {
+        "type": "brand-kit",
+        "value": "buttonColors-primaryText"
+      },
+      "defaultBackgroundColor": {
+        "type": "brand-kit",
+        "value": "buttonColors-primaryFill"
+      },
+      "defaultBorderColor": {
+        "type": "brand-kit",
+        "value": "buttonColors-primaryOutlineColor"
+      },
+      "soldOutText": "Sold Out",
+      "soldOutIcon": {
+        "url": "https://assets.tapcart.com/default-icon-options/circle_x.svg"
+      },
+      "soldOutTextColor": {
+        "type": "brand-kit",
+        "value": "buttonColors-primaryText"
+      },
+      "soldOutBackgroundColor": {
+        "type": "brand-kit",
+        "value": "stateColors-disabled"
+      },
+      "soldOutBorderColor": {
+        "type": "brand-kit",
+        "value": "stateColors-disabled"
+      },
+      "cornerRadius": 4,
+      "textAlignment": "center",
+      "padding": {
+        "top": 6,
+        "bottom": 6,
+        "left": 8,
+        "right": 8
+      }
+    },
+    "enabled": true
+  },
+  "useStandardEndpoint": false,
+  "itemsShown": 4,
+  "excludedProductIds": "",
+  "backgroundAndPadding": {
+    "backgroundColor": {
+      "type": "brand-kit",
+      "value": "coreColors-pageColor"
+    },
+    "cornerRadius": 0,
+    "borderColor": {
+      "type": "brand-kit",
+      "value": "coreColors-dividingLines"
+    },
+    "borderSides": [],
+    "padding": {
+      "top": 8,
+      "bottom": 8,
+      "right": 16,
+      "left": 16
+    },
+    "enabled": true
+  }
+}
